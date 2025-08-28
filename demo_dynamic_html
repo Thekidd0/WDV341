@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>PHP Test</title>
+</head>
+<body>
+    <?php
+        $myName = "Corrine";
+        ?>
+
+        <h2>My name is <?php echo $myName ?></h2>
+        <h2>My name is <?= $myName ?></h2>
+
+    <?php
+        $fruits = ["Apple", "Banana", "Cherry", "Date"];
+        $arrayLength = count($fruits);
+
+        for ($1 = 0; < $arrayLength; $1++) {
+            echo "Fruit at index " . $1 . ": " . $fruits[s1] . "<br>";
+
+}
+        echo "Using the foreach Loop: <br>";
+        foreach ($fruits as $fruit) {
+            echo $fruit . "<br>";
+        }
+
+        $index = 1;
+        while ($index < 6) {
+            echo "The index variable is: " > $index;
+        }
+        ?>
+
+
+
+
+</body>
+</html>
